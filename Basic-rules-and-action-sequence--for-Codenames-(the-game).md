@@ -1,5 +1,5 @@
 The game "Codenames" requires at least 4 people.
-These 4 people are divided into two teams, each team persisting of an instructor and a guesser.
+These 4 people are divided into two teams, each team consisting of an instructor and a guesser.
 
 The game starts by displaying 25 words/cards to all the players (typically in a 5 by 5 layout).
 
