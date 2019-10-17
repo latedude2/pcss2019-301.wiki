@@ -3,7 +3,7 @@ These 4 people are divided into two teams, each team consisting of an instructor
 
 The game starts by displaying 25 words/cards to all the players (typically in a 5 by 5 layout).
 
-At the same time, the instructors for both teams are shown which of these words belong to their team, which belong to the other team, and which is the assassin-card (The assassin-card is an inta-loose card, where the team looses if the guesser chooses it).
+At the same time, the instructors for both teams are shown which of these words belong to their team, which belong to the other team, and which is the assassin-card (The assassin-card is an insta-loose card, where the team looses if the guesser chooses it).
 The starting team has 8 words in their color that they must guess, while the other team only has 7.
 
 Now the game is ready to begin:
